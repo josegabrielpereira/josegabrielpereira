@@ -24,6 +24,7 @@ jobs:
           filename: github-metrics.svg
           template: classic
           base: header, activity, community, repositories, metadata
+          base_indepth: yes
           repositories_affiliations: owner, collaborator
           config_timezone: America/Sao_Paulo
           plugin_languages: yes
