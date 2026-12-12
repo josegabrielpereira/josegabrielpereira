@@ -1,6 +1,6 @@
 ## Hello People eu sou o José Gabriel Pereira!!!
 
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=josegabrielpereira&show_icons=true&theme=onedark)
+![Estatísticas de José Gabriel Pereira no GitHub](./github-metrics.svg)
 
 <div style="display: inline_block"><br>
   <img align="center" alt="Gabe-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
